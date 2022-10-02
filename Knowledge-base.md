@@ -29,14 +29,14 @@ https://stackoverflow.com/questions/6974822/shutdown-hook-c
 https://stackoverflow.com/questions/6753215/run-process-during-windows-shutdown
 
 ## WM_QUERYENDSESSION
-https://stackoverflow.com/questions/2273106/why-do-other-applications-still-shutdown-even-when-i-return-false-to-the-wm-quer
+https://stackoverflow.com/questions/2273106/why-do-other-applications-still-shutdown-even-when-i-return-false-to-the-wm-quer  
 https://learn.microsoft.com/en-us/windows/win32/shutdown/wm-queryendsession?redirectedfrom=MSDN
 
 ## Message window without interface
 https://stackoverflow.com/questions/47767786/how-to-prevent-a-system-shutdown-without-having-a-window?noredirect=1&lq=1
 
 ## ShutdownBlockReasonCreate
-https://stackoverflow.com/questions/7538006/prevent-windows-shutdown-with-custom-message
+https://stackoverflow.com/questions/7538006/prevent-windows-shutdown-with-custom-message  
 https://stackoverflow.com/questions/29190413/can-anyone-provide-an-example-of-how-to-use-windows-shutdownblockreasoncreate
 
 ## Record Windows shutdown cancel behavior
